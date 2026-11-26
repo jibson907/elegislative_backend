@@ -1,0 +1,12 @@
+node_modules/
+
+# Secrets - never commit
+.env
+atlas-credentials.env
+*.env
+!.env.example
+
+# Old MySQL exports (personal data, password hashes)
+database/
+
+*.log
